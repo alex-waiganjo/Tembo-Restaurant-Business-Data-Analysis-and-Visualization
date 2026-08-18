@@ -1,6 +1,6 @@
 # Tembo Restaurant Business Analysis
 
-A comprehensive data analysis and visualization project for Tembo Restaurant, focusing on booking operations, guest management, staff performance and hotel services improvement.
+ Data analysis and visualization for random Restaurant, focusing on booking operations, guest management, staff performance and hotel services improvement.
 
 # Project Overview
 1. **Raw CSV Restaurant Data containing the following details:**
@@ -18,6 +18,7 @@ A comprehensive data analysis and visualization project for Tembo Restaurant, fo
       - Duplicates checks and removal
       - Data standardization (formatting dates, trimming leading and trailing spaces, capitalization to title case, correcting typos)
       - Staff and payment method validation
+        
 3. **Business Analysis Questions:**
       - Revenue analysis: Total revenue by month, by room type, by payment method
       - Occupancy: Which room types are booked most? Average nights stayed per room type
@@ -25,6 +26,7 @@ A comprehensive data analysis and visualization project for Tembo Restaurant, fo
       - Staff performance: Which staff handled the most bookings? Which department generates most revenue?
       - Trends: Revenue growth month over month (window function). Busiest vs quietest months
       - Cancellations: Cancellation rate per room type. Revenue lost from cancellations and no-shows
+        
 4. **Reporting Queries Involved:**
      - SQL Views:
        - guest_view
@@ -37,6 +39,7 @@ A comprehensive data analysis and visualization project for Tembo Restaurant, fo
        - idx_bookings_staff_name
        - idx_bookings_guest_city
        - idx_bookings_check_in_date
+         
 5. **Data Visualisation in Power BI:**
      - Modifying the SQL views to Power BI measures
      - Creating charts, tables, slicers and text boxes to create a final dashboard and reports.
