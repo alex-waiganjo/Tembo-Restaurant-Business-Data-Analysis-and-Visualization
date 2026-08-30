@@ -1,6 +1,6 @@
 # Tembo Restaurant Business Analysis
 
-Tembo Restaurant & Hotel Analytics is an end-to-end business intelligence project designed to optimize hospitality operations, guest experience, staff productivity, and revenue performance.
+Tembo Restaurant & Hotel Analytics is an end-to-end business intelligence designed to optimize hospitality operations, guest experience, staff productivity, and revenue performance.
 
 By leveraging a relational database workflow in PostgreSQL and interactive reporting in Power BI, raw operational records were transformed into clean analytical schemas, materialized views, optimized indexes, and stakeholder-ready executive dashboards.
 
